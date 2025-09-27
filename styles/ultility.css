@@ -1,0 +1,41 @@
+/* ultility-firt */
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+/* Info */
+
+/* Layout automático 
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 80px;
+
+position: absolute;
+width: 1040px;
+height: 447px;
+left: calc(50% - 1040px/2);
+top: 120px;
+
+
+/* 
+/* Intro 
+
+width: 1366px;
+height: 750px;
+
+background: url(image.png);
+
+ Auto layout por dentro 
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+ */
+
+
