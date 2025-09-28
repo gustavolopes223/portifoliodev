@@ -1,12 +1,15 @@
 #destaques {
     background-color: var(--gray-500);
     padding-top: 72px;
+    padding-bottom: 144px;
     
-    main{
-        display: grid;
-        place-items: center;
-        margin-bottom: 56px;
-    }
+}
+
+.title {
+    display: grid;
+    place-items: center;
+    margin-bottom: 56px;
+
     p{
         color: var(--red);
         font: var(--subtitle);

@@ -11,4 +11,13 @@
     margin: 72px 120px;
 }
 
+.title-sm {
+    font: var(--title-sm);
+    color: var(--gray-100);
+}
+.text-sm {
+    font: var(--text-sm);
+    color: var(--gray-200);
+}
+
 
