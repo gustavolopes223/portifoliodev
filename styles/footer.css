@@ -1,0 +1,45 @@
+footer {
+    background-image: url(../assets/image/Background_Contacts.png);
+
+    display: grid;
+}
+
+#contatos {
+    margin-top: 128px;
+    margin-bottom: 48px;
+    gap: 10px;
+    text-align: center;
+}
+
+#links {
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 200px;
+    gap: 16px;
+}
+
+.btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+    background-color: var(--gray-400);
+    border-radius: 8px;
+
+    width: 400px;
+    height: 60px;
+    padding-inline: 20px;
+
+    a{
+        text-decoration: none;
+
+    }img{
+        vertical-align: middle;
+    }
+}
+
+.btn:hover {
+    border: 1px solid var(--blue);
+}

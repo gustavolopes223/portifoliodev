@@ -20,4 +20,19 @@
     color: var(--gray-200);
 }
 
+.title-md {
+    font: var(--title-md);
+    color: var(--gray-100);
+}
+
+.tetx-md {
+    font: var(--text-md);
+    color: var(--gray-200);
+}
+
+.prpl {
+    font: var(--subtitle);
+    color: var(--purple);
+}
+
 
